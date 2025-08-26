@@ -33,6 +33,11 @@ dependencies:
   provider: ^6.0.5  # Gestion d'état
   intl: ^0.18.1     # Formatage des prix
   math_expressions: ^2.3.0  # Calculs mathématiques
+#  Secound
+#  firebase_core: ^2.15.1
+#  firebase_auth: ^4.9.0
+#  cloud_firestore: ^4.9.1
+#  First
   firebase_core: ^2.32.0
   cloud_firestore: ^4.9.1
   firebase_auth: ^4.11.1
