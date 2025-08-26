@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853875284264",
+    "project_id": "resto-project-aymen",
+    "storage_bucket": "resto-project-aymen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853875284264:android:093663083f5b2b765d581d",
+        "android_client_info": {
+          "package_name": "com.example.caisse_restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCOW8mtMjRoQf0veMZlYU4nZtIZ38Batg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
